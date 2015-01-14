@@ -1,0 +1,21 @@
+Spazio di collaborazione e aggiornamento per l'ebook di tributo ad Aaron Swartz. Maggiori info (e i download) [qui](http://aaronswartztributo.tumblr.com/).
+
+## Come contribuire
+
+### Per rilettori
+
+Fate login su GitHub (se non avete un account, registratevi in alto a destra)
+Tornate qui
+Modificate e correggete gli errori nei file .md. Salvate. 
+Yuppi.
+
+
+### Per smanettoni
+
+Usiamo [GitBook](https://github.com/GitbookIO/gitbook) per generare automaticamente l'ebook e il [sito statico](aubreymcfato.github.io/aaronswartz/).
+
+Dopo aver installato GitBook, per generare l'epub è sufficiente lanciare il comando `gitbook epub` dal branch `master`.
+
+Per generare il sito navigabile è invece sufficiente il comando `gitbook build`. Viene creato automaticamente nella cartella `_book`.
+
+Per aggiornare il branch `gh-pages` del proprio repo e vedere al volo le meraviglie dell'aggiornamento, usate il comando `git subtree push --prefix _book origin gh-pages`.
