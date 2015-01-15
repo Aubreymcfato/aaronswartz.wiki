@@ -4,10 +4,10 @@ Spazio di collaborazione e aggiornamento per l'ebook di tributo ad Aaron Swartz.
 
 ### Per rilettori
 
-Fate login su GitHub (se non avete un account, registratevi in alto a destra)
-Tornate qui
-Modificate e correggete gli errori nei file .md. Salvate. 
-Yuppi.
+* Fate login su GitHub (se non avete un account, registratevi in alto a destra)
+* Tornate qui
+* Modificate e correggete gli errori nei file .md. Salvate. 
+* Yuppi.
 
 
 ### Per smanettoni
