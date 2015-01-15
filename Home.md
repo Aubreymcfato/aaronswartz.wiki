@@ -5,9 +5,10 @@ Spazio di collaborazione e aggiornamento per l'ebook di tributo ad Aaron Swartz.
 ### Per rilettori
 
 * Fate login su GitHub (se non avete un account, registratevi in alto a destra)
-* Tornate qui
-* Modificate e correggete gli errori nei file .md. Salvate. 
-* Yuppi.
+* Tornate e cliccate [qui](https://github.com/Aubreymcfato/aaronswartz/blob/master/SUMMARY.md).
+* Siete all'interno dell'Indice del libro. Scegliete una pagina da modificare e correggere, fatelo, poi salvate. 
+* Yuppii! 
+* Continuate con un'altra pagina.
 
 
 ### Per smanettoni
