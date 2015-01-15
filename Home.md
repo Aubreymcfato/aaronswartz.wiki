@@ -16,6 +16,4 @@ Usiamo [GitBook](https://github.com/GitbookIO/gitbook) per generare automaticame
 
 Dopo aver installato GitBook, per generare l'epub è sufficiente lanciare il comando `gitbook epub` dal branch `master`.
 
-Per generare il sito navigabile è invece sufficiente il comando `gitbook build`. Viene creato automaticamente nella cartella `_book`.
-
-Per aggiornare il branch `gh-pages` del proprio repo e vedere al volo le meraviglie dell'aggiornamento, usate il comando `git subtree push --prefix _book origin gh-pages`.
+Per generare il sito navigabile è invece sufficiente il comando `gitbook build --output=./gh-pages`. In questo modo verrà generato nella sottocartella `gh-pages` e sarà navigabile. Per aggiornare il branch `gh-pages` del proprio repo e vedere al volo le meraviglie dell'aggiornamento, usate il comando `git subtree push --prefix gh-pages origin gh-pages`.
